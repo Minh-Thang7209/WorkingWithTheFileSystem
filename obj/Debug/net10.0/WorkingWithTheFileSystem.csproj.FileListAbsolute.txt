@@ -1,0 +1,14 @@
+/Users/thang1/WorkingWithTheFileSystem/bin/Debug/net10.0/WorkingWithTheFileSystem
+/Users/thang1/WorkingWithTheFileSystem/bin/Debug/net10.0/WorkingWithTheFileSystem.deps.json
+/Users/thang1/WorkingWithTheFileSystem/bin/Debug/net10.0/WorkingWithTheFileSystem.runtimeconfig.json
+/Users/thang1/WorkingWithTheFileSystem/bin/Debug/net10.0/WorkingWithTheFileSystem.dll
+/Users/thang1/WorkingWithTheFileSystem/bin/Debug/net10.0/WorkingWithTheFileSystem.pdb
+/Users/thang1/WorkingWithTheFileSystem/obj/Debug/net10.0/WorkingWithTheFileSystem.GeneratedMSBuildEditorConfig.editorconfig
+/Users/thang1/WorkingWithTheFileSystem/obj/Debug/net10.0/WorkingWithTheFileSystem.AssemblyInfoInputs.cache
+/Users/thang1/WorkingWithTheFileSystem/obj/Debug/net10.0/WorkingWithTheFileSystem.AssemblyInfo.cs
+/Users/thang1/WorkingWithTheFileSystem/obj/Debug/net10.0/WorkingWithTheFileSystem.csproj.CoreCompileInputs.cache
+/Users/thang1/WorkingWithTheFileSystem/obj/Debug/net10.0/WorkingWithTheFileSystem.dll
+/Users/thang1/WorkingWithTheFileSystem/obj/Debug/net10.0/refint/WorkingWithTheFileSystem.dll
+/Users/thang1/WorkingWithTheFileSystem/obj/Debug/net10.0/WorkingWithTheFileSystem.pdb
+/Users/thang1/WorkingWithTheFileSystem/obj/Debug/net10.0/WorkingWithTheFileSystem.genruntimeconfig.cache
+/Users/thang1/WorkingWithTheFileSystem/obj/Debug/net10.0/ref/WorkingWithTheFileSystem.dll
